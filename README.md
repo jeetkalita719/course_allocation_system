@@ -10,10 +10,6 @@ The primary objective of this research problem is to develop an assignment schem
 
 This problem is unique due to the flexibility it offers regarding the number of courses faculty members can take, distinct from typical Assignment problems. Potential modifications may include adjusting the maximum number of courses "y" for each category of professors, instead of requiring exact adherence, or extending the number of professor categories beyond the existing three to devise a more generalised solution.
 
-## *Solution :*
-
-Solution Report : https://drive.google.com/file/d/1KULSXwacj21KtGMQMWcbt5G-AG7DV8NW/view?usp=sharing
-
 ## *File Structure :* 
 - main.cpp - It contains the main function which has to be executed.
 
@@ -26,5 +22,6 @@ Solution Report : https://drive.google.com/file/d/1KULSXwacj21KtGMQMWcbt5G-AG7DV
 ## *Limitations :*
 
 A limitation of this algorithm is that it may struggle with handling a very large number of courses and professors due to its relatively high time complexity.
+
 
 
